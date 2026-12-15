@@ -63,6 +63,8 @@ body {
   padding-top: 75px;
 }
 
+THIS TO THE BOTTOM OF style.css --- */
+
 .navbar.projects-nav {
   flex-wrap: wrap;
   gap: 12px;
@@ -153,3 +155,4 @@ body.projects-page {
 .fs-btn:hover {
   background-color: #ffffff;
   color: #7f0000;
+}
